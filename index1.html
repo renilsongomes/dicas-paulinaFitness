@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paulina fitness</title>
+    <link rel="stylesheet" href="./bootstrap/bootstrap.css/bootstrap.min.css">
+</head>
+<style>
+    .container{
+        color: #fff;
+        background-color: #b69898;
+    }
+    header {
+        justify-content: center;
+    }
+    section h3{
+        color: rgb(188, 103, 170);
+    }
+</style>
+<body>
+<div class="container">
+    <header>
+        <h2>PAULINA FITNESS</h2>
+    <section id="carousel">
+        <h1>Com Paulina fitness você supera os seus limites</h1>
+        <h3>Dia da mulher: </h3>
+            <div class="container">
+                <div id="carousel-exemplo" class="carousel carousel-fade slide" data-bs-ride="carousel"><!--
+                carousel-fade trás um efeito simulando o sumiço da foto A e o aparecimento da foto B.
+                quando se usa apenas isso daqui as imagens somem, isso porque temos 
+                        que adicionar 2 coisas para o bootstrap entender que esse conteúdo se trata de carousel:
+                        1ª atributo: data-bs-ride (e logo na frente difitamos simplismente "=carousel e na imagem colocamos a clase "active" para saber
+                        quais devem serem exibidas primeiro")-->
+                    <div class="carousel-inner" >
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img class="d-block w-100"  src="./images/mulher_de_colete_ azul.jpg" alt="mulher de colete azul"/>
+                        <div class="carousel-caption">
+                            <!--podemos observar que d-block juntamente com a w-100 servio para que o dsilapy fosse bloqueado em 100%-->
+                            <h2>Estilo</h2>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img class="d-block w-100"  src="./images/mulher_com_um_guarda_chuva.jpg" alt="mulher pulando com um guarda chuva"/>
+                        <div class="carousel-caption">
+                            <!--podemos observar que d-block juntamente com a w-100 servio para que o dsilapy fosse bloqueado em 100%-->
+                            <h2>Liberdade</h2>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img class="d-block w-100"  src="./images/mulher_cheirando_uma_flor.jpg" alt="mulher cheirando uma flor"/>
+                        <div class="carousel-caption">
+                            <!--podemos observar que d-block juntamente com a w-100 servio para que o dsilapy fosse bloqueado em 100%-->
+                            <h2>Amor</h2>
+                        </div>
+                    </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                        <img class="d-block w-100"  src="./images/mulher_de_laço.jpg" alt="mulher de laço"/>
+                        <div class="carousel-caption">
+                            <!--podemos observar que d-block juntamente com a w-100 servio para que o dsilapy fosse bloqueado em 100%-->
+                            <h2>Bem-star</h2>
+                        </div>
+                    </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                        <img class="d-block w-100"  src="./images/mulher_de_vestido_ rosa.jpg" alt=""/>
+                        <div class="carousel-caption">
+                            <!--podemos observar que d-block juntamente com a w-100 servio para que o dsilapy fosse bloqueado em 100%-->
+                            <h2>Criatividade</h2>
+                        </div>
+                    </div>
+                    </div>
+                    <button data-bs-target="#carousel-exemplo" data-bs-slide="prev" class="carousel-control-prev" type="button"><!--
+                        data-bs-target="#carousel-exemplo" quem será afetado
+                        -->
+                            <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <!--botão de proximo:-->
+                    <button data-bs-target="#carousel-exemplo" data-bs-slide="next" class="carousel-control-next" type="button">
+                            <span class="carousel-control-next-icon"></span>
+                    </button>
+                    <!--essa div mostra para o user quantas imagens que temos ao todo dentro do nosso carousel-->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carousel-exemplo" class="active" data-bs-slide-to="0"></button>
+                        <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="2"></button>
+                        <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="3"></button>
+                        <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="4"></button>
+                    </div>
+            </div>
+        </div>
+    </header>
+    <section class="promo">
+        <h2>Dicas do dia</h2>
+    <div class="row">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header"><!--podemos preceber que a cor de fundo do cabeçalho não é branca,
+                        é um cinza bem claro-->
+                    seja criativo
+                    </div>
+                    <img src="https://picsum.photos/100/100" alt="imgem aleatoria">
+                    <!--agora iremos adicionar o corpo do card-->
+                    <div class="card-body">
+                        <h4 class="card-title">tenha uma vida com cores</h4>
+                        <h5 class="card-subtitle">Pois a vida é muito mais do que pensamos</h5>
+                        <!--para utilizarmos os atalhos para a criação de texto é só colocar dentro de chaves{}-->
+                    <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam 
+                        totam consequuntur eum, tenetur nostrum autem suscipit quos
+                        commodi iure eius ex atque unde fugiat itaque sint? Numquam, nulla culpa.</p>
+                        <a href="" class="btn btn-primary">botão link</a>
+                    </div>
+                </div>
+            </div>
+        <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header"><!--podemos preceber que a cor de fundo do cabeçalho não é branca,
+                        é um cinza bem claro-->
+                        seja inusitado
+                    </div>
+                    <img src="https://picsum.photos/100/100" alt="imgem aleatoria">
+                    <!--agora iremos adicionar o corpo do card-->
+                    <div class="card-body">
+                        <h4 class="card-title">O mundo é muito imprevisivel</h4>
+                        <h5 class="card-subtitle">não viva por viver sendo apenas mais um</h5>
+                        <!--para utilizarmos os atalhos para a criação de texto é só colocar dentro de chaves{}-->
+                    <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam 
+                        totam consequuntur eum, tenetur nostrum autem suscipit quos
+                        commodi iure eius ex atque unde fugiat itaque sint? Numquam, nulla culpa.</p>
+                        <a href="" class="btn btn-primary">botão link</a>
+                    </div>
+                </div>
+            </div>
+        <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header"><!--podemos preceber que a cor de fundo do cabeçalho não é branca,
+                        é um cinza bem claro-->
+                        tenha uma vida colorida
+                    </div>
+                    <img src="https://picsum.photos/100/100" alt="imgem aleatoria">
+                    <!--agora iremos adicionar o corpo do card-->
+                    <div class="card-body">
+                        <h4 class="card-title">tenha amor a cores</h4>
+                        <h5 class="card-subtitle">com cores teremos muito mais amor</h5>
+                        <!--para utilizarmos os atalhos para a criação de texto é só colocar dentro de chaves{}-->
+                    <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam 
+                        totam consequuntur eum, tenetur nostrum autem suscipit quos
+                        commodi iure eius ex atque unde fugiat itaque sint? Numquam, nulla culpa.</p>
+                        <a href="" class="btn btn-primary">botão link</a>
+                    </div>
+                </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header"><!--podemos preceber que a cor de fundo do cabeçalho não é branca,
+                        é um cinza bem claro-->
+                        tenha elegância 
+                    </div>
+                    <img src="https://picsum.photos/100/100" alt="imgem aleatoria">
+                    <!--agora iremos adicionar o corpo do card-->
+                    <div class="card-body">
+                        <h4 class="card-title">Elegância</h4>
+                        <h5 class="card-subtitle">assim você encanta todos por onde passar</h5>
+                        <!--para utilizarmos os atalhos para a criação de texto é só colocar dentro de chaves{}-->
+                    <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam 
+                        totam consequuntur eum, tenetur nostrum autem suscipit quos
+                        commodi iure eius ex atque unde fugiat itaque sint? Numquam, nulla culpa.</p>
+                        <a href="" class="btn btn-primary">botão link</a>
+                    </div>
+                </div>
+        </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header"><!--podemos preceber que a cor de fundo do cabeçalho não é branca,
+                        é um cinza bem claro-->
+                        viva de forma distinta
+                    </div>
+                    <img src="https://picsum.photos/100/100" alt="imgem aleatoria">
+                    <!--agora iremos adicionar o corpo do card-->
+                    <div class="card-body">
+                        <h4 class="card-title">guarda chuva</h4>
+                        <h5 class="card-subtitle">sinta se a mais bela ao ponto de flutuar</h5>
+                        <!--para utilizarmos os atalhos para a criação de texto é só colocar dentro de chaves{}-->
+                    <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam 
+                        totam consequuntur eum, tenetur nostrum autem suscipit quos
+                        commodi iure eius ex atque unde fugiat itaque sint? Numquam, nulla culpa.</p>
+                        <a href="" class="btn btn-primary">botão link</a>
+                    </div>
+                </div>
+            </div>
+        <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header"><!--podemos preceber que a cor de fundo do cabeçalho não é branca,
+                        é um cinza bem claro-->
+                        viva sem limites
+                    </div>
+                    <img src="https://picsum.photos/100/100" alt="imgem aleatoria">
+                    <!--agora iremos adicionar o corpo do card-->
+                    <div class="card-body">
+                        <h4 class="card-title">Limites</h4>
+                        <h5 class="card-subtitle">não deixe niguem dizer o seu limite</h5>
+                        <!--para utilizarmos os atalhos para a criação de texto é só colocar dentro de chaves{}-->
+                    <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam 
+                        totam consequuntur eum, tenetur nostrum autem suscipit quos
+                        commodi iure eius ex atque unde fugiat itaque sint? Numquam, nulla culpa.</p>
+                        <a href="" class="btn btn-primary">botão link</a>
+                    </div>
+                </div>
+        </div>
+    </section>
+</div>
+
+    <script src="./bootstrap/boostrap.js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
